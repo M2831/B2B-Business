@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXIAL CONNECTION TRADING</title>
+    <!-- Google Font for a modern, clean look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/favicon.ico">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="navbar">
+        <div class="logo" >AXIAL CONNECTION<strong>  TRADING</strong></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#materials">Our Materials</a>
+    
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Premium Raw Materials, Delivered Reliably.</h1>
+            <p>The trusted supply backbone for local manufacturing and industrial production.</p>
+            <a href="#materials" class="btn-primary">View Offerings</a>
+        </div>
+    </section>
+
+    <!-- About Section (Mission & Quality) -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-box">
+                    <h2 style="color: white;">Our Mission</h2>
+                    <p>To empower local industries and manufacturers by providing consistent, high-grade raw materials backed by transparent sourcing and reliable delivery.</p>
+                </div>
+                <div class="about-box">
+                    <h2 style="color: white;">Quality Standards</h2>
+                    <p>We believe that consistency is the foundation of manufacturing. Every batch of raw materials we supply undergoes strict vetting from verified sources to ensure it meets industrial specifications before it reaches your facility.</p>
+                </div>
+            </div>
+
+            <!-- Why Choose Us Cards -->
+            <div class="why-us-container">
+                <h2 class="section-title">Why Choose Us?</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <h3>Strict Quality Control</h3>
+                        <p>We partner only with reputable producers to guarantee that the materials you receive are pure, reliable, and consistent.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Flexible Order Capacities</h3>
+                        <p>As a growing partner, we cater to both small-batch testing and large-scale manufacturing requirements.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Dependable Timelines</h3>
+                        <p>We know a delayed delivery stops your production line. We provide honest lead times and transparent communication.</p>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+   <!-- Core Materials Section -->
+<section id="materials" class="materials-section">
+    <div class="container">
+        <h2 class="section-title">Core Material Offerings</h2>
+        <p style="text-align: center; margin-bottom: 40px; color: #64748b;">We supply a specialized range of high-grade industrial materials tailored to your production specs.</p>
+        <div class="cards-grid">
+            
+            <div class="material-card" onclick="openModal('food-modal')">
+                <div class="card-image-wrapper">
+                    <img src="images/foodingredients.jpg" alt="Food Ingredients">
+                </div>
+                <div class="card-text-content">
+                    <h3>Food & Beverage Ingredients</h3>
+                    <p>High-purity, food-grade additives and raw ingredients optimized for safe food manufacturing applications.</p>
+                    <button class="btn-secondary" onclick="openModal('food-modal')">See more</button>
+                </div>
+            </div>
+            
+            <div class="material-card" onclick="openModal('pharma-modal')">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1532187643603-ba119ca4109e?auto=format&fit=crop&w=400&q=80" alt="Pharmaceutical Materials">
+                </div>
+                <div class="card-text-content">
+                    <h3>Pharmaceuticals</h3>
+                    <p>Consistent, compliant, and ethically sourced active ingredients and excipients available for bulk delivery.</p>
+                    <button class="btn-secondary" onclick="openModal('pharma-modal')">See more</button>
+                </div>
+            </div>
+            
+            <div class="material-card" onclick="openModal('feed-modal')">
+                <div class="card-image-wrapper">
+                    <img src="images/feeds.jpg" alt="Agriculture Feed">
+                </div>
+                <div class="card-text-content">
+                    <h3>Feed & Veterinary</h3>
+                    <p>Premium agricultural raw materials and nutrition elements formulated to ensure animal feed stability and performance.</p>
+                    <button class="btn-secondary" onclick="openModal('feed-modal')">See more</button> 
+                </div>
+            </div>
+            
+            <div class="material-card" onclick="openModal('cosmetics-modal')">
+                <div class="card-image-wrapper">
+                    <img src="images/cosmetic.jpg" alt="Cosmetics & Personal Care Ingredients">
+                </div>
+                <div class="card-text-content">
+                    <h3>Cosmetics & Personal Care</h3>
+                    <p>High-grade chemical bases, emollients, and active components tailored for personal care formulation.</p>
+                    <button class="btn-secondary" onclick="openModal('cosmetics-modal')">See more</button> 
+                </div>
+            </div>
+            
+            <div class="material-card" onclick="openModal('industrial-modal')">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=400&q=80" alt="Industrial Materials">
+                </div>
+                <div class="card-text-content">
+                    <h3>Industrial</h3>
+                    <p>Heavy-duty chemical compounds and bulk raw materials engineered for robust manufacturing processes.</p>
+                    <button class="btn-secondary" onclick="openModal('industrial-modal')">See more</button> 
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- POPUP MODALS (Hidden by default) -->
+
+<!-- Food & Beverage Modal -->
+<div id="food-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('food-modal')">&times;</span>
+        <h2>Food & Beverage Ingredients</h2>
+        <p>We source and distribute premium-grade ingredients for food production:</p>
+        
+    <!--Sub Category 1 Acid Regulators-->    
+        <strong> <h3>Acids Regulators/ Acidulants/Alkalis</h3></strong>
+        
+        <ul class="no-bullets">
+            <br>
+            <li>Ascorbic Acid, plain and coated</li>
+            <li>Critic Acid Anhydrous Fine Powder, food grade</li>
+            <li>Glucono-delta-lactone(GDL)</li>
+            <li>Lactic Acid</li>
+            <li>Sodium Lactate</li>
+            <li>Potassium Lactate</li>
+            <li>Sodium Citrate Anhydrous</li>
+            <li>Sodium Citrate Di-hydrate</li>
+            <li>Potassium Citrate</li>
+        </ul>
+
+    <!--anti-caking Agents-->
+    <strong><h3> Anti-caking Agents</h3></strong>
+        
+        <ul class="no-bullets">
+            <br>
+            <li>Tri-calcium Phosphate(TCP)</li>
+            
+        </ul>
+
+    <!--Antioxidants-->    
+        <strong> <h3>Acids Regulators/ Acidulants/Alkalis</h3></strong>
+        
+        <ul class="no-bullets">
+            <br>
+            <li>di-a-tocopherol</li>
+            <li>Sodium Ascorbate</li>
+            
+        </ul>
+
+    <!--Blinders/Emulsifiers/Firming agents/ Stabilizer / Thickeners-->    
+    <strong> <h3>Blinders/Emulsifiers/Firming agents/ Stabilizer / Thickeners</h3></strong>
+        
+        <ul class="no-bullets">
+            <br>
+            <li>Konjac Powder</li>
+            <li>Locust Bean Gum</li>
+            <li>Modified Starch</li>
+            <li>Potato Starch</li>
+            <li>Pea Starch</li>
+            <li>Sodium Alginate</li>
+            <li>Sodium Stearoyl Lactylate (SSL)</li>
+            <li>Tapioca Starch</li>
+            <li>Vital Wheat Gluten</li>
+            <li>Xanthan Gum</li>
+        </ul>
+
+    <!--Colouring / Colorants-->
+    <strong> <h3>Colouring / Colorants</h3></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Aluminum and Natural Lakes</li>
+            <li>Beta-carotene</li>
+            <li>Canthaxanthin</li>
+            <li>FD&C Blue No.1 (Brilliant Blue)</li>
+            <li>FD&C Blue No.2 (Indigo Carmine)</li>
+            <li>FD&C Green No.3(Fast Green)</li>
+            <li>FD&C Red No. 3 (Erythrosine)</li>
+            <li>FD&C Red No. 40(Allura Red)</li>
+            <li>FD&C Yellow No. 5 (Tartrazine)</li>
+            <li>FD&C Yellow No. 6 (Sunset Yellow)</li>
+            <li>Lycopene</li>
+            <li>Natural Colors</li>
+        </ul>
+
+    <!--Chelating Agent-->
+    <strong><h3>Chelating Agent</h3></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Glucono-delta-lactone (GDL)</li>
+            <li>Sodium Gluconate</li>
+        </ul>
+    <!--Flavours-->
+    <strong><h3>Flavours</h3></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Savory (Meat, Pork, Beef, Smoke, etc.)</li>
+            <li>Sweet (Apple, Banana, Orange, etc.)</li>
+        </ul>
+
+    <!--Flavour Enhancers / Agents-->
+    <strong><h3>Flavour Enhancers / Agents</h3></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Caffeine Anhydrous (Natural/Synthetic)</li>
+            <li>Malt Extract</li>
+        </ul>
+
+    <!--Leavening / Raising Agents-->
+    <strong><h3>Leavening / Raising Agents</h3></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Di-calcium Phosphate</li>
+            <li>Glucono-delta-Lactone</li>
+            <li>Mono-calcium Phosphate(Anhydrous and Monohydrate powder)</li>
+            <li>Sodium Acid Pyrophosphate (SAPP)</li>
+            <li>Sodium Aluminum Phosphate(SALP)</li>
+            <li>Sodium Bicarbonate</li>
+            <li>Sodium Aluminum Sulphate(SAS)</li>
+        </ul>
+    <!--Nutritional Supplements / Fortificants Vitamins and Minerals-->
+    <strong><h3>Nutritional Supplements / Fortificants Vitamins and Minerals</h3></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Vitamin A (Palmitate and Acetate)</li>
+            <li>Vitamin D (D<sub>2</sub>- Ergocalcilferol and D<sub>3</sub>- Cholecalciferol)</li>
+            <li>Vitamin E</li>
+            <li>Vitamin A + D (AD <sub>2</sub> and AD <sub>3</sub>)</li>
+            <li>Vitamin B1, B2, B3, B6, B12</li>
+            <li>Beta-carotene</li>
+            <li>Folic Acid</li>
+            <li>Customized Vitamin and Mineral Premixes</li>
+        </ul>
+    <!--Minerals Calcium-->
+    <strong><h3>Minerals</h3><h4 style="text-decoration: underline;">Calcium</h4></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Calcium Lactate Gluconate</li>
+            <li>Calicium Citrate</li>
+            <li>Tri-calicium Citrate</li>
+            <li>Tri-calicium Citrate Tetra-hydrate</li>
+            <li>Di - and Tri-calcium phosphate (di-hydrate and anhydrous)</li>
+            <li>Calcium Carbonate Light</li>
+            <li>Calcium Carbonate Heavy</li>
+            
+        </ul>
+        <!--Iron-->
+        <strong><h4  style="text-decoration: underline;">Iron</h4></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Ferric Pyrophosphate, Soluble</li>
+            <li>Ferous Fumarate</li>
+            <li>Iron, Electrolytic</li>
+            
+        </ul>
+        <!--Magnesium-->    
+        <strong><h4  style="text-decoration: underline;">Magnesium</h4></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Di - and Tri-magnesium Phosphate</li>
+            <li>Tri-Magnesium Citrate (Anhydrous and Monohydrate)</li>
+            
+        </ul>
+        <!--Potassium-->
+                <strong><h4  style="text-decoration: underline;">Potassium</h4></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Tri-potassium Citrate Monohydrate</li>
+            <li>Potasium Gluconate Anhydrous</li>
+            <li>Potassium Hydrogen Aspartate</li>
+            
+        </ul>
+        <!--Zinc-->
+                <strong><h4  style="text-decoration: underline;">Zinc</h4></strong>
+
+        <ul class="no-bullets">
+            <br>
+            <li>Zinc Citrate</li>
+            <li>Zinc sulphate (heptahydrate and monohydrate)</li>
+            
+        </ul>
+        <!--Preservatives-->
+        <strong><h3>Preservatives</h3></strong>
+        <ul class="no-bullets">
+            <br>
+            <li>Calcium Propionate</li>
+            <li>Potassium Chloride</li>
+            <li>Potassium Citrate</li>
+            <li>Potassium Sorbate</li>
+            <li>Sodium Benzoate</li>
+            <li>Sodium Erythorbate</li>
+            
+        </ul>
+        <!--Sweeteners-->
+        <strong><h3>Sweeteners</h3></strong>
+        <ul class="no-bullets">
+            <br>
+            <li>Acesulfame K</li>
+            <li>Aspartame</li>
+            <li>Dextrose Anhydrous</li>
+            <li>Dextrose Monohydrate</li>
+            <li>Lactose Powder</li>
+            <li>Malto-Dextrime(DE 10-12; DE 12-14; etc)</li>
+            <li>Stevia</li>
+            <li>Sucralose</li>
+            
+        </ul>
+        <a href="#contact" class="btn-primary" onclick="openModal('Contactinformation-modal')" style="display:inline-block; margin-top:20px;">Inquire About These Materials</a>
+    </div>
+</div>
+
+<!-- Pharmaceuticals Modal -->
+<div id="pharma-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('pharma-modal')">&times;</span>
+        <h2>Pharmaceutical Materials</h2>
+        <p>High-compliance chemical compounds and excipients:</p>
+        <ul class="no-bullets">
+            <li>Taste Masking Ingredients</li>
+            <li>Pharmaceutical Excipients</li>
+            <li>Active Pharmaceutical Ingredients</li>
+            <li>Binders</li>
+            <li>Coatings</li>
+            <li>Disintegrants</li>
+            <li>Fillers / Diluents</li>
+            <li>Flavours</li>
+            <li>Glidants</li>
+            <li>Lubricants</li>
+            <li>Preservative</li>
+        </ul>
+        <a href="#contact" class="btn-primary" onclick="openModal('Contactinformation-modal')" style="display:inline-block; margin-top:20px;">Inquire About These Materials</a>
+    </div>
+</div>
+
+<!-- Feed & Veterinary Modal -->
+<div id="feed-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('feed-modal')">&times;</span>
+        <h2>Feed & Veterinary Supplies</h2>
+        <p>Reliable components for livestock nutrition and animal health manufacturing:</p>
+        <ul class="no-bullets">
+            <li>Additives</li>
+            <li>Amino Acids</li>
+            <li>Antibiotics</li>
+            <li>Colourants</li>
+            <li>Disinfectants</li>
+            <li>Excipients</li>
+            <li>Milk Replacers</li>
+            <li>Meals</li>
+            <li>Minerals</li>
+            <li>Vitamins</li>
+        </ul>
+        <a href="#contact" class="btn-primary" onclick="openModal('Contactinformation-modal')" style="display:inline-block; margin-top:20px;">Inquire About These Materials</a>
+    </div>
+</div>
+
+<!-- Cosmetics Modal -->
+<div id="cosmetics-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('cosmetics-modal')">&times;</span>
+        <h2>Cosmetics & Personal Care</h2>
+        <p>Premium ingredients optimized for skincare, haircare, and cosmetic formulation:</p>
+        
+        <ul class="no-bullets">
+            <li>Acidifiers</li>
+            <li>Anti-aging Agents</li>
+            <li>Anti-plaque Agents</li>
+            <li>Antioxidants</li>
+            <li>Antiperspirants</li>
+            <li>Bactericidals</li>
+            <li>Buffering Agents</li>
+            <li>Chelating Agents</li>
+            <li>Deodorisers</li>
+            <li>Emollients</li>
+            <li>Exfoliants</li>
+            <li>Hair Growth Agents</li>
+            <li>Moisturisers</li>
+            <li>pH Adjusters</li>
+            <li>Preservative</li>
+        </ul>
+        <a href="#contact" class="btn-primary" onclick="openModal('Contactinformation-modal')" style="display:inline-block; margin-top:20px;">Inquire About These Materials</a>
+    </div>
+</div>
+
+<!-- Industrial Modal -->
+<div id="industrial-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('industrial-modal')">&times;</span>
+        <h2>Industrial Compounds</h2>
+        <p>Bulk raw chemicals and materials for heavy manufacturing:</p>
+        <ul class="no-bullets">
+            <li>Additives</li>
+            <li>Fillers</li>
+            <li>Mineral Oils</li>
+            <li>Plasticisers</li>
+            <li>Sizing Agents</li>
+            <li>Solvents</li>
+        </ul>
+        <a href="#contact" class="btn-primary" onclick="openModal('Contactinformation-modal')" style="display:inline-block; margin-top:20px;">Inquire About These Materials</a>
+    </div>
+</div>
+<!--Contact Information-->
+
+<!-- Contact Information Modal -->
+<div id="Contactinformation-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('Contactinformation-modal')">&times;</span>
+        <h2>Contact Information</h2>
+        <p>For more information about our industrial compounds, please contact us:</p>
+        <ul class="no-bullets">
+            <li><strong>Phone:</strong> 09338551185, 09177671983 </li>
+            <li><strong>Email:</strong> axialconnectiontrading349@gmail.com</li>
+            <li><strong>Address:</strong>349 Everlasting St. Mayapyap Sur</li>
+        </ul>
+    </div>
+</div>
+<!-- Add this tiny script tag right before your closing </body> tag -->
+<script>
+function openModal(modalId) {
+    document.getElementById(modalId).style.display = "flex";
+}
+function closeModal(modalId) {
+    document.getElementById(modalId).style.display = "none";
+}
+// Close modal if user clicks outside the white box
+window.onclick = function(event) {
+    if (event.target.classList.contains('modal')) {
+        event.target.style.display = "none";
+    }
+}
+</script>
+    
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Axial Connection Trading All Rights Reserved. | Dedicated B2B Solutions</p>
+    </footer>
+
+</body>
+</html>

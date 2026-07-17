@@ -1,0 +1,428 @@
+/* --- Base Reset & Typography --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #1e293b;
+    background-color: #f8fafc;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #0f172a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #0f172a;
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+
+.logo strong {
+    color: #f97316; /* Professional Safety Orange Accent */
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+.btn-nav {
+    background: #f97316;
+    color: #ffffff !important;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.btn-nav:hover {
+    background: #ea580c;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: linear-gradient(rgba(20, 24, 33, 0.82), rgba(30, 35, 45, 0.88)), 
+                url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    max-width: 800px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #cbd5e1;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #f97316;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background: #ea580c;
+}
+
+/* --- About Section & Grids --- */
+/* --- About Section na may Background Image at Overlay --- */
+.about-section {
+    /* Ang linear-gradient ang nagsisilbing dark screen sa ibabaw ng photo para madaling basahin ang text */
+    background: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.78)), 
+                url(images/Axial\ back.png) no-repeat center center/cover;
+    background-attachment: fixed; /* Optional: Nagbibigay ng magandang parallax/scrolling effect */
+    color: black; /* Ginagawang puti ang lahat ng text sa loob para kitang-kita */
+}
+/* Siguraduhing maliwanag ang mga pamagat */
+.about-section h2, 
+.about-section .section-title {
+    color: #ffffff;
+}
+
+/* Konting adjustment sa grid boxes para sa Mission at Quality */
+.about-box h2 {
+    border-left: 4px solid #f97316; /* Pinapanatili ang orange line accent */
+    padding-left: 10px;
+}
+
+.about-box p {
+    color: #cbd5e1; /* Bahagyang light gray ang kulay ng talata para masarap sa mata basahin */
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+@media (max-width: 768px) {
+    .about-grid { grid-template-columns: 1fr; }
+}
+
+.about-box h2 {
+    color: #0f172a;
+    margin-bottom: 15px;
+    border-left: 4px solid #f97316;
+    padding-left: 10px;
+}
+
+/* --- Why Choose Us & Material Cards --- */
+.why-us-container {
+    margin-top: 40px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 40px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card, .material-card {
+    background: #f8fafc;
+    padding: 30px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover, .material-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.card h3, .material-card h3 {
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+/* --- Materials Section --- */
+.materials-section {
+    background: rgba(241, 245, 249, 0.85); /* Light cool gray at 85% opacity */
+}
+
+/* --- Card Layout Optimization with Images --- */
+
+/* Reset raw padding on the main card container so image spans perfectly to the borders */
+.material-card {
+    padding: 0 !important; 
+    overflow: hidden; /* Keeps the card container rounded edges clean */
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+}
+
+/* Hard crop wrapper bounding box */
+.card-image-wrapper {
+    width: 100%;
+    height: 190px; /* Forces all uploaded photos into matching uniform dimensions */
+    overflow: hidden;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Image rendering constraints */
+.card-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Crops the photo natively without squishing dimensions */
+    transition: transform 0.4s ease; /* Adds a modern smooth scale effect */
+}
+
+/* Micro-interaction zoom on individual card context pointer focus */
+.material-card:hover .card-image-wrapper img {
+    transform: scale(1.04);
+}
+
+/* Isolated layout positioning container block for text elements */
+.card-text-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-text-content h3 {
+    margin-bottom: 10px;
+}
+
+.card-text-content p {
+    font-size: 0.95rem;
+    color: #64748b;
+    margin-bottom: auto; /* Pushes button element elements into matching alignments */
+}
+
+
+
+.btn-secondary {
+    display: inline-block;
+    margin-top: 20px;
+    color: #f97316;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    transition: border 0.2s;
+}
+
+.btn-secondary:hover {
+    border-color: #f97316;
+}
+
+/* --- Contact Section & Form --- */
+.contact-section {
+    background: #ffffff;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #f8fafc;
+    padding: 40px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #f97316;
+}
+
+.btn-submit {
+    width: 100%;
+    background: #0f172a;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background: #1e293b;
+}
+
+/* --- Footer --- */
+footer {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.9rem;
+    border-top: 1px solid #1e293b;
+}
+
+/* --- See More Popup (Modal) Styles --- */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.6); /* Dark translucent overlay */
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    max-width: 500px;
+    width: 100%;
+    position: relative;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.3s ease-out;
+
+    /* --- ADD THESE THREE LINES FOR AUTOMATIC SCROLLING --- */
+    max-height: 85vh;       /* Limits the window height to 85% of any screen */
+    overflow-y: auto;       /* Automatically adds a vertical scrollbar if the list gets too long */
+    padding-right: 25px;    /* Gives a little extra space so the scrollbar doesn't cover text */
+
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.close-btn {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 1.8rem;
+    color: #94a3b8;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close-btn:hover {
+    color: #0f172a;
+}
+
+.modal-content h2 {
+    color: #0f172a;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+    border-left: 4px solid #f97316;
+    padding-left: 10px;
+}
+
+.modal-content p {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.modal-content ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.modal-content li {
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: 600;
+}
+
+/* Change button style inside card from anchor link style to a clickable layout cursor */
+.material-card button.btn-secondary {
+    background: none;
+    border: none;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: 20px;
+    color: #f97316;
+    font-weight: 600;
+    border-bottom: 2px solid transparent;
+    transition: border 0.2s;
+}
+
+.material-card button.btn-secondary:hover {
+    border-color: #f97316;
+}
+
+.no-bullets{
+     list-style: none;
+     padding: 0;
+}
